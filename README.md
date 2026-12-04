@@ -11,6 +11,6 @@ to be self-hosted. No build step: the repository root is the site.
 - `assets/fonts/` — Avenir Next LT Pro and P22 Mackinac (licensed; see the folder README)
 - `vercel.json` — long-lived caching for `/assets`
 
-Live third-party embeds: Typeform popups, the Hylo map, and a YouTube video.
+Live third-party embeds: the Hylo map and a YouTube video. The Typeform "Nominate" and "Apply" buttons from the original were removed.
 
 Local preview: `python3 -m http.server` then open http://localhost:8000
